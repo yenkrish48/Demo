@@ -93,7 +93,7 @@ You'll see an interactive prompt:
 
 ```
 ============================================================
-  Bug_Report_Agent AGENT
+  Bug_Report_Agent
   Powered by LangChain + OpenAI
 ============================================================
 
