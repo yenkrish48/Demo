@@ -93,7 +93,7 @@ You'll see an interactive prompt:
 
 ```
 ============================================================
-  EMAIL Bug_Report_Agent AGENT
+  Bug_Report_Agent AGENT
   Powered by LangChain + OpenAI
 ============================================================
 
@@ -101,7 +101,7 @@ Describe the bug or error, and the agent will analyze it and provide root causes
 
 Type 'quit' to exit.
 
-Your email idea:
+Your bug report:
 ```
 
 Type your Bug Report / Error Description (e.g., `thank my team for finishing the project on time`) and the agent will generate root causes debugging steps. You'll also see detailed logs showing the agent's reasoning and tool calls.
